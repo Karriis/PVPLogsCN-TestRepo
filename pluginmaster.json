@@ -1,0 +1,24 @@
+﻿{
+    "DalamudApiLevel":  14,
+    "ApplicableVersion":  "any",
+    "LastUpdate":  1797401300,
+    "IsHide":  false,
+    "DownloadLinkTesting":  "https://raw.githubusercontent.com/Karriis/PVPLogsCN-TestRepo/main/plugins/PVPLogsCN.Test/latest.zip",
+    "AssemblyVersion":  "4.0.0.1",
+    "Description":  "全新重写的 PVPLogsCN 7.x 测试版卫月插件，默认对接测试服 https://api-test.karriis.com，仅保留登录、纷争前线全量采集上传与 Debug 日志。使用 /pvplogs 或 /plogstest 打开界面。",
+    "Punchline":  "PVPLogsCN 7.x 测试版卫月插件（登录 / 上传 / Debug日志）",
+    "DownloadCount":  0,
+    "InternalName":  "PVPLogsCN.Test",
+    "DownloadLinkInstall":  "https://raw.githubusercontent.com/Karriis/PVPLogsCN-TestRepo/main/plugins/PVPLogsCN.Test/latest.zip",
+    "RepoUrl":  "https://github.com/Karriis/PVPLogsCN-TestRepo",
+    "IsTestingExclusive":  false,
+    "Author":  "Karriis",
+    "Tags":  [
+                 "pvp",
+                 "frontline",
+                 "pvplogs",
+                 "test"
+             ],
+    "Name":  "PVPLogsCN (测试版)",
+    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Karriis/PVPLogsCN-TestRepo/main/plugins/PVPLogsCN.Test/latest.zip"
+}
